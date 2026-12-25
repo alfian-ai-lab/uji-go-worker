@@ -21,7 +21,7 @@ import (
 	_ "github.com/lib/pq"
 )
 
-const versi = "1"
+const versi = "2"
 
 const (
 	jumlahWorker = 3
